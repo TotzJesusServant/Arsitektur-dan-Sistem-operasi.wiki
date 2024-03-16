@@ -1,0 +1,1 @@
+Int ada di Control Unit (CU).
