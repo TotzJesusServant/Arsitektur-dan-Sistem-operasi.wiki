@@ -1,4 +1,10 @@
-Int ada di Control Unit (CU).
+## Dimanakah letak Rangkaian Interupsi
+
+Rangkaian interrupt (interupsi) dalam sebuah sistem komputer biasanya terletak di bagian pengendali sistem (control unit/CU), bukan di unit aritmetika-logika (arithmetic logic unit/ALU).
+
+Control unit (CU) bertanggung jawab untuk mengatur aliran data dan instruksi di dalam CPU. Salah satu tugas utama CU adalah menangani interrupt. Ketika sebuah interrupt terjadi, CU akan menghentikan eksekusi instruksi yang sedang berlangsung dan menentukan tindakan yang sesuai untuk merespons interrupt tersebut, seperti memanggil rutinitas penanganan interrupt yang sesuai.
+
+ALU, di sisi lain, adalah bagian dari CPU yang bertanggung jawab untuk melakukan operasi aritmetika (penjumlahan, pengurangan, perkalian, pembagian) dan logika (AND, OR, NOT, dll). Meskipun ALU memainkan peran penting dalam menjalankan instruksi-instruksi tertentu, termasuk instruksi yang mungkin terlibat dalam penanganan interrupt, rangkaian interrupt tidak secara langsung terletak di dalam ALU.
 
 ## Perbedaan program dengan instruksi int atau tidak
 
