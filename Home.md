@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 ## Arsitektur komputer dan tahun penemuannya.
 
 Tentu, berikut adalah beberapa jenis arsitektur komputer dan tahun penemuannya:
@@ -79,16 +72,27 @@ Sistem operasi pada komputer EDSAC pertama memiliki fitur-fitur dasar yang mendu
 Ini adalah beberapa fitur dasar yang mungkin dimiliki oleh sistem operasi awal untuk komputer EDSAC. Namun, perlu diingat bahwa pada saat itu, sistem operasi jauh lebih sederhana dibandingkan dengan sistem operasi modern yang kita kenal sekarang.
 
 
+## Analogi sederhana sistem operasi.
+
+Ya, analogi itu cukup cocok! Anda bisa memandang sistem operasi sebagai "manager" dari komputer. Mari kita bahas:
+
+1. **Direktur = Hardware Komputer**: Di level atas, kita memiliki "direktur," yang dalam konteks komputer adalah perangkat keras (hardware) seperti CPU, memori, dan perangkat input/output. Mereka adalah sumber daya utama yang tersedia untuk melakukan pekerjaan.
+
+2. **Manager = Sistem Operasi**: Kemudian, ada "manager," yang dalam kasus ini adalah sistem operasi. Sistem operasi bertanggung jawab untuk mengelola dan mengkoordinasikan penggunaan sumber daya (seperti CPU, memori, dan perangkat) untuk menjalankan program-program (tugas-tugas) yang diberikan oleh pengguna atau aplikasi.
+
+3. **Pekerja = Program dan Proses**: Program-program dan proses-proses yang berjalan pada komputer dapat dianggap sebagai "pekerja" yang menjalankan tugas-tugas tertentu. Mereka membutuhkan bimbingan dan alokasi sumber daya dari manajer (sistem operasi) untuk berhasil menyelesaikan tugas mereka.
+
+4. **Manajemen Tugas = Sistem Operasi**: Sistem operasi mengatur waktu proses, membagi memori, menangani input/output, dan melakukan banyak tugas manajemen lainnya untuk memastikan bahwa tugas-tugas dilakukan secara efisien dan efektif sesuai dengan kebutuhan yang diberikan oleh pengguna atau aplikasi.
+
+Jadi, sama seperti seorang manajer yang mengelola sumber daya perusahaan dan memastikan bahwa tugas-tugas diberikan dan diselesaikan dengan baik oleh karyawan, sistem operasi melakukan fungsi yang serupa dalam mengelola sumber daya komputer dan menjalankan program-program yang diberikan oleh pengguna atau aplikasi.
+
+
 ## Penjalanan program sebelum dan sesudah ada sistem operasi
 program-program dijalankan langsung pada perangkat keras tanpa lapisan abstraksi yang terpisah seperti sistem operasi. Meskipun demikian, beberapa program kontrol dan pengawasan sederhana mungkin telah ada untuk membantu penggunaan dan pengoperasian mesin tersebut.
 
-Analogi:
-1. Seperti pekerja yang mendapat proyek harus menyediakan driver dan mobil operasional sendiri untuk ke site tanpa manajer.
-2. Mari kita gunakan analogi sebuah restoran untuk menjelaskan perbedaan antara menjalankan program langsung pada perangkat keras tanpa lapisan abstraksi dan menggunakan lapisan abstraksi seperti sistem operasi:
-
 1. **Tanpa Lapisan Abstraksi (Menjalankan Program Langsung pada Perangkat Keras)**:
-
-Analogi: Memasak langsung di atas tungku.
+Analogi 1: Seperti pekerja yang mendapat proyek harus menyediakan driver dan mobil operasional sendiri untuk ke site tanpa manajer.
+Analogi 2: Memasak langsung di atas tungku.
 Deskripsi: Bayangkan Anda memasak di atas tungku terbuka, tanpa menggunakan alat memasak modern seperti kompor gas atau listrik. Anda memasak makanan langsung di atas api, mengatur suhu dan waktu masak secara manual. Setiap instruksi (seperti menambahkan bahan atau membalikkan makanan) dilakukan langsung oleh Anda tanpa perantaraan apa pun.
 
 Dalam konteks komputer, ini mirip dengan menjalankan program langsung pada perangkat keras tanpa menggunakan sistem operasi. Program tersebut berinteraksi langsung dengan perangkat keras, mengatur dan mengelola sumber daya secara manual, tanpa lapisan abstraksi tambahan.
